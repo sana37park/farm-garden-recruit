@@ -1,0 +1,243 @@
+import React from 'react';
+import { Sparkles, Clock, Calendar, Users, MapPin, ArrowRight, Bird, Flower, Heart, Sun } from 'lucide-react';
+
+const App = () => {
+  return (
+    <div className="min-h-screen bg-[#fdfbf7] font-sans text-slate-800">
+      
+      {/* Navbar / Top Bar */}
+      <nav className="flex items-center justify-between px-6 py-4 bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-stone-100">
+        <div className="font-bold text-xl tracking-tight text-emerald-800 flex items-center gap-2">
+          <Flower size={24} className="text-emerald-600" />
+          Farm Garden Hotel
+        </div>
+        <a href="#apply" className="bg-emerald-600 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-emerald-700 transition shadow-sm">
+          応募する
+        </a>
+      </nav>
+
+      {/* Hero Section */}
+      <header className="relative w-full h-[500px] md:h-[600px] flex items-center justify-center overflow-hidden">
+        {/* Background Image */}
+        <div className="absolute inset-0">
+          <img 
+            src="https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&q=80" 
+            alt="Farm Garden Atmosphere" 
+            className="w-full h-full object-cover opacity-90"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/60 via-transparent to-transparent"></div>
+        </div>
+
+        {/* Hero Content */}
+        <div className="relative z-10 text-center px-4 max-w-4xl mx-auto mt-20">
+          <span className="inline-block bg-yellow-400 text-yellow-900 px-4 py-1 rounded-full text-sm font-bold mb-6 shadow-md transform -rotate-2">
+            <Bird size={16} className="inline mr-1" /> ニワトリ6羽とお待ちしてます
+          </span>
+          <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 drop-shadow-md leading-tight">
+            海と緑に囲まれた<br/>
+            DIYホテルで働きませんか？
+          </h1>
+          <p className="text-lg md:text-xl text-white/90 mb-10 font-medium">
+            沼津市内浦三津・ファームガーデンホテル<br/>
+            丁寧な清掃ができる、新しい仲間を募集中です。
+          </p>
+          <div className="flex flex-col md:flex-row gap-4 justify-center">
+             <div className="bg-white/90 backdrop-blur px-6 py-3 rounded-xl shadow-lg text-left border-l-4 border-emerald-500">
+                <p className="text-xs text-slate-500 font-bold uppercase tracking-wider">時給</p>
+                <p className="text-xl font-bold text-slate-800">1,200円〜</p>
+             </div>
+             <div className="bg-white/90 backdrop-blur px-6 py-3 rounded-xl shadow-lg text-left border-l-4 border-emerald-500">
+                <p className="text-xs text-slate-500 font-bold uppercase tracking-wider">時間</p>
+                <p className="text-xl font-bold text-slate-800">9:00 - 15:00</p>
+             </div>
+          </div>
+        </div>
+      </header>
+
+      {/* Intro Section */}
+      <section className="py-20 px-6">
+        <div className="container mx-auto max-w-5xl">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="space-y-6">
+              <h2 className="text-3xl font-bold text-emerald-900 leading-snug">
+                夫婦で手作りした、<br/>温かい場所です。
+              </h2>
+              <p className="text-slate-600 leading-relaxed">
+                ファームガーデンホテルは、一般的なビジネスホテルとは少し違います。
+                建物も内装も、私たち夫婦がDIYでコツコツと作り上げました。
+              </p>
+              <p className="text-slate-600 leading-relaxed">
+                庭には6羽のニワトリが歩き回り、季節の植物が彩りを添えます。
+                そんなのんびりした雰囲気の中で、お客様が心地よく過ごせるようにお手伝いしてくれませんか？
+              </p>
+              <div className="pt-4">
+                <div className="flex items-center gap-4 text-emerald-700 font-bold bg-emerald-50 p-4 rounded-lg inline-block">
+                   <Heart className="fill-emerald-600 text-emerald-600" />
+                   楽しい人と一緒に働きたい！
+                </div>
+              </div>
+            </div>
+            <div className="grid grid-cols-2 gap-4">
+               <img src="https://images.unsplash.com/photo-1444858291040-58f756a3bdd6?auto=format&fit=crop&q=80" alt="Garden" className="rounded-2xl shadow-lg w-full h-48 object-cover transform translate-y-4" />
+               <img src="https://images.unsplash.com/photo-1598965402089-897ce52e8355?auto=format&fit=crop&q=80" alt="DIY Tools" className="rounded-2xl shadow-lg w-full h-48 object-cover transform -translate-y-4" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Job Description Cards */}
+      <section className="py-20 bg-stone-100 px-6 relative">
+        {/* Decorative elements */}
+        <div className="absolute top-0 left-0 w-full h-20 bg-gradient-to-b from-[#fdfbf7] to-transparent"></div>
+        
+        <div className="container mx-auto max-w-5xl">
+          <div className="text-center mb-16">
+            <span className="text-emerald-600 font-bold tracking-widest text-sm uppercase">Work</span>
+            <h2 className="text-3xl md:text-4xl font-bold text-stone-800 mt-2">清掃業務・ハウスキーピング</h2>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-6">
+            {/* Card 1 */}
+            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-shadow border border-stone-200">
+              <div className="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mb-6">
+                <Sparkles size={28} />
+              </div>
+              <h3 className="text-xl font-bold mb-4 text-stone-800">水回りの磨き上げ</h3>
+              <p className="text-stone-600 leading-relaxed text-sm">
+                バスルームやトイレをピカピカに。水滴を拭き上げるひと手間で、清潔感がグッと変わります。
+              </p>
+            </div>
+
+            {/* Card 2 */}
+            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-shadow border border-stone-200">
+              <div className="w-14 h-14 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600 mb-6">
+                <Sun size={28} />
+              </div>
+              <h3 className="text-xl font-bold mb-4 text-stone-800">客室のリセット</h3>
+              <p className="text-stone-600 leading-relaxed text-sm">
+                シーツ交換や掃除機がけ、消毒拭き上げ。次のお客様への「おもてなし」の気持ちを込めてリセットします。
+              </p>
+            </div>
+
+            {/* Card 3 */}
+            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-shadow border border-stone-200">
+              <div className="w-14 h-14 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 mb-6">
+                <Flower size={28} />
+              </div>
+              <h3 className="text-xl font-bold mb-4 text-stone-800">DIYや植物ケアも</h3>
+              <p className="text-stone-600 leading-relaxed text-sm">
+                興味があれば、植物の剪定やホテルのDIYもお手伝いください！「やってみたい」気持ちを歓迎します。
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-12 bg-emerald-50 rounded-2xl p-8 text-center max-w-3xl mx-auto border border-emerald-100">
+            <h4 className="font-bold text-emerald-800 text-lg mb-2">🔰 清掃のペースについて</h4>
+            <p className="text-emerald-900/80">
+              チェックイン時間（15時）に間に合えば、急かすことはありません。<br/>
+              スピードよりも<span className="font-bold underline decoration-emerald-400 decoration-2 underline-offset-2">「丁寧さ」</span>を大切にしてくださいね。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Recruitment Details (Menu Style) */}
+      <section id="apply" className="py-20 px-6">
+        <div className="container mx-auto max-w-4xl">
+           <div className="bg-white rounded-3xl shadow-xl overflow-hidden border border-stone-200">
+             <div className="bg-stone-800 text-white p-8 text-center">
+               <h2 className="text-2xl font-bold tracking-wide">RECRUITMENT</h2>
+               <p className="text-stone-400 text-sm mt-2">募集要項</p>
+             </div>
+
+             <div className="p-8 md:p-12 space-y-8">
+               
+               {/* Item */}
+               <div className="flex flex-col md:flex-row md:items-start gap-4 border-b border-stone-100 pb-8">
+                 <div className="min-w-[140px] flex items-center gap-2 text-emerald-700 font-bold">
+                   <Users size={20} /> 求める人
+                 </div>
+                 <div>
+                   <p className="text-lg font-bold text-stone-800 mb-2">掃除が得意な方・丁寧な作業ができる方</p>
+                   <p className="text-stone-600 text-sm leading-relaxed">
+                     黙々と作業するのが好きな方も、ワイワイやるのが好きな方も、どちらも歓迎です！<br/>
+                     「綺麗にするのが好き」という気持ちがあれば大丈夫です。
+                   </p>
+                 </div>
+               </div>
+
+               {/* Item */}
+               <div className="flex flex-col md:flex-row md:items-start gap-4 border-b border-stone-100 pb-8">
+                 <div className="min-w-[140px] flex items-center gap-2 text-emerald-700 font-bold">
+                   <Clock size={20} /> 勤務時間
+                 </div>
+                 <div>
+                   <p className="text-lg font-bold text-stone-800 mb-2">9:00 〜 15:00</p>
+                   <p className="text-stone-600 text-sm">
+                     ・1日3時間〜OK<br/>
+                     ・清掃が早く終われば早上がりも可能です。
+                   </p>
+                 </div>
+               </div>
+
+               {/* Item */}
+               <div className="flex flex-col md:flex-row md:items-start gap-4 border-b border-stone-100 pb-8">
+                 <div className="min-w-[140px] flex items-center gap-2 text-emerald-700 font-bold">
+                   <Calendar size={20} /> 勤務日程
+                 </div>
+                 <div>
+                   <div className="flex flex-wrap gap-2 mb-3">
+                     <span className="px-3 py-1 bg-emerald-100 text-emerald-700 rounded-full text-xs font-bold">平日・土日</span>
+                     <span className="px-3 py-1 bg-red-100 text-red-700 rounded-full text-xs font-bold">GW</span>
+                     <span className="px-3 py-1 bg-red-100 text-red-700 rounded-full text-xs font-bold">お盆</span>
+                     <span className="px-3 py-1 bg-red-100 text-red-700 rounded-full text-xs font-bold">年末年始</span>
+                   </div>
+                   <p className="text-stone-600 text-sm leading-relaxed">
+                     日常的に<span className="font-bold text-emerald-700 border-b border-emerald-300">平日や土日</span>にシフトに入れる方を募集しています！<br/>
+                     さらに、GW・お盆・年末年始などの連休（繁忙期）に出勤できる方は大歓迎です。一緒にホテルを盛り上げてください。
+                   </p>
+                 </div>
+               </div>
+
+               {/* Item */}
+               <div className="flex flex-col md:flex-row md:items-start gap-4">
+                 <div className="min-w-[140px] flex items-center gap-2 text-emerald-700 font-bold">
+                   <MapPin size={20} /> 勤務地
+                 </div>
+                 <div>
+                   <p className="text-lg font-bold text-stone-800">ファームガーデンホテル</p>
+                   <p className="text-stone-600">静岡県沼津市内浦三津318-1</p>
+                   <div className="mt-4 h-48 bg-stone-200 rounded-xl overflow-hidden relative">
+                     {/* Map Placeholder */}
+                     <img src="https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?auto=format&fit=crop&q=80" alt="Map Area" className="w-full h-full object-cover opacity-60" />
+                     <div className="absolute inset-0 flex items-center justify-center font-bold text-stone-500">駿河湾のすぐ近くです</div>
+                   </div>
+                 </div>
+               </div>
+
+             </div>
+             
+             {/* CTA */}
+             <div className="bg-emerald-50 p-8 text-center border-t border-emerald-100">
+               <p className="text-emerald-900 mb-6 font-medium">興味を持ってくださった方、まずはお話ししませんか？</p>
+               <button className="bg-emerald-600 text-white font-bold py-4 px-10 rounded-full shadow-lg hover:bg-emerald-700 transition transform hover:-translate-y-1 flex items-center gap-2 mx-auto">
+                 ジモティーから応募する <ArrowRight size={18} />
+               </button>
+             </div>
+           </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-white border-t border-stone-200 py-10 text-center">
+         <div className="flex items-center justify-center gap-2 text-emerald-800 font-bold mb-4">
+            <Flower size={20} /> Farm Garden Hotel
+         </div>
+         <p className="text-stone-500 text-sm">© Farm Garden Hotel Recruitment</p>
+      </footer>
+
+    </div>
+  );
+};
+
+export default App;
